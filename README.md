@@ -15,6 +15,8 @@ OBS: Para que um triângulo seja válido, os tamanhos dos seus lados devem obede
 
 2. Implemente sua lógica em `ClassificacaoTrianguloRestController#getClassificacaoTriangulo`;
 
+3. Caso o triângulo seja válido (EQUILÁTERO, ISÓSCELES, ESCALENO), deve ser retornado o HTTP Status 200, além da classificação como string no corpo da resposta. Caso o triângulo seja inválido (INVÁLIDO), deve ser retornado HTTP Status 400, além da string "INVÁLIDO" no corpo da resposta.
+
 # Observações
 
 1. A documentação da API (Swagger) pode ser consultada em: http://localhost:8080/swagger-ui/index.html
